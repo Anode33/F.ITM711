@@ -1,0 +1,16 @@
+# Keep only preparation notebooks and Python scripts under 01_DATA.
+/01_DATA/**
+!/01_DATA/**/
+!/01_DATA/**/*.ipynb
+!/01_DATA/**/*.py
+
+# Local datasets, dashboard exports, map data and archives.
+*.[cC][sS][vV]
+*.geojson
+*.rar
+
+# Notebook checkpoints and Python caches.
+/.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]

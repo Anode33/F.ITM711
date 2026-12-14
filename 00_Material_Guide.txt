@@ -1,0 +1,34 @@
+﻿ИЛГЭЭСЭН МАТЕРИАЛЫН ЗААВАР
+
+Сэдэв: Монголын математикийн олимпиадын E ангиллын гүйцэтгэлийн шинжилгээ ба таамаглал
+Оюутан: Батбаатарын Анударь (J.DS26E004)
+Хичээл: F.ITM711 – Өгөгдлийн загварчлал, дүрслэл
+
+16. Эх өгөгдлийн файл
+    01_DATA/RAW/ — Эх өгөгдөл, 11 үндсэн CSV болон хуудасны өгөгдөл
+    01_DATA/CLEAN/MMO_E_clean.csv — Цэвэрлэсэн өгөгдөл
+    01_DATA/source_manifest.csv — Эх сурвалж, URL, огноо
+    01_DATA/school_names.csv — Сургуулийн нэршил
+
+17. Код / Скрипт
+    01_DATA/data_preparation.ipynb — Өгөгдөл цуглуулалт, цэвэрлэгээ
+    02_ANALYSIS/J.DS26E004_MMO_analysis_submission.ipynb — Үндсэн шинжилгээ, дүрслэл, машин сургалт
+    03_VIZUALIZATION/MMO_dashboard_submission.py — Dashboard-ийн код
+
+18. График / Дүрслэл
+    03_VIZUALIZATION/figures/ — PNG графикууд, интерактив HTML
+
+19. Бичмэл тайлан
+    04_REPORT/J.DS26E004_MMO_written_report_final.docx — 8 хуудастай үндсэн тайлан
+
+20. Танилцуулга (сонголт)
+    04_REPORT/J.DS26E004_MMO_visual_report_final.pdf — График тайлан
+    03_VIZUALIZATION/MMO_dashboard_submission.py — Интерактив Dashboard
+
+    Dashboard ажиллуулах команд (03_VIZUALIZATION хавтсаас):
+    python -m streamlit run MMO_dashboard_submission.py
+
+    Dashboard-ийн дэмжих файлууд (03_VIZUALIZATION/):
+    dashboard_ml_results.csv
+    mongolia.geojson
+    MMO_2026_prediction_snapshot.csv
